@@ -148,9 +148,6 @@ The dataset contains various house attributes such as:
 
 ---
 
-##  Author
-
-**Vinay**
 
 ---
 
